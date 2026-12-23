@@ -1,0 +1,54 @@
+key,lat,lon,radius_m,name,source
+MADRID,4.0580,-73.6727,120,La Madrid,OSM neighbourhood facilities
+JULIANA,4.0683,-73.6671,300,Villa Juliana,OSM place
+PORFIA,4.0787,-73.6700,300,Ciudad Porfía,OSM place
+SUPERGAS,4.1578,-73.6612,60,Súper Gas,estimate: west end of Calle 44 beyond Galán
+GALAN,4.1567,-73.6576,250,Galán,OSM place
+HOSPITAL,4.1447,-73.6440,150,Hospital Departamental,OSM hospital
+COVISAN,4.1405,-73.5857,150,Covisán,estimate: Carrera 18 Este north of Calle 35
+ABASTOS,4.1213,-73.6111,150,Central de Abastos,OSM Llanabastos
+RELIQUIA,4.1320,-73.5490,250,La Reliquia,OSM health centre
+BETTY,4.1218,-73.5333,150,Betty Camacho,OSM police post
+FUNDADORES,4.1262,-73.6420,350,Parque Los Fundadores,estimate
+TERMINAL,4.1322,-73.6036,300,Terminal de Transportes,OSM bus station
+COFREM,4.1471,-73.6208,300,Colegio Cofrem,OSM college
+SAENTRADA,4.1290,-73.5672,250,San Antonio - entrada,OSM Carrera 40 Este
+SANANTONIO,4.1165,-73.5614,150,San Antonio - El Brillante,estimate: south end of Carrera 44 Este
+CHARRASCAL,4.0862,-73.6585,150,Charrascal,OSM place
+MESETAS,4.1452,-73.6550,150,Mesetas,OSM place
+AZOTEA,4.1425,-73.6515,200,La Azotea,OSM sports field
+BUQUE,4.1390,-73.6425,250,El Buque,OSM shopping centre
+VIRREY,4.1569,-73.6558,150,El Virrey,OSM place
+CUNCIA,4.0504,-73.7404,400,La Cuncia,OSM place
+GUAYURIBA,4.0490,-73.7655,300,Río Guayuriba,estimate: OSM restaurant and school beside the river
+RUBI,4.1002,-73.6372,100,El Rubí,OSM place
+MONTECARLO,4.0990,-73.6543,400,Montecarlo,OSM place
+GLORIETAPORFIA,4.0885,-73.6704,120,Glorieta de Porfía,OSM roundabout
+ROCHELA,4.1032,-73.6510,300,La Rochela,OSM place
+LOMALINDA,4.1099,-73.6614,150,Loma Linda,OSM place
+VILLAHERMOSA,4.1035,-73.6195,200,Villa Hermosa,estimate: near Calle 17 Sur and San Fernando
+CENTAUROS,4.1122,-73.6320,350,Multifamiliares Los Centauros,OSM place
+PIEDEMONTE,4.1105,-73.6375,300,Amarillo - Piedemonte,OSM place
+MARGARITAS,4.1027,-73.6440,300,Rincón de las Margaritas,OSM place
+CATUMARE,4.1067,-73.6532,300,Catumare,OSM place
+AMERICAS,4.1244,-73.6532,100,Las Américas,OSM place
+NUEVACOLOMBIA,4.1515,-73.5947,250,Nueva Colombia,OSM school
+PORTALES,4.1466,-73.5885,250,Portales del Llano,OSM shop
+AEROPUERTO,4.1690,-73.6135,300,Aeropuerto Vanguardia,OSM airport
+BRIGADA,4.1185,-73.6135,300,Glorieta Séptima Brigada,estimate
+ROSITA,4.1128,-73.6130,250,La Rosita,OSM place
+SANTAMARIA,4.1148,-73.6172,250,Conjunto Santa María,OSM place
+REMANSOS,4.1164,-73.6180,250,Remansos de Rosablanca,OSM place
+POMPEYA,4.0631,-73.3970,400,Pompeya,OSM church and place Alto Pompeya
+SANFERNANDO,4.1027,-73.6160,200,San Fernando,OSM place
+BALMORAL,4.0959,-73.6154,350,Balmoral,OSM place
+OCARROS,4.1860,-73.6088,250,Bioparque Los Ocarros,OSM zoo
+APIAY,4.0920,-73.5560,200,Vereda Apiay,OSM school
+SUIZA,4.0659,-73.5040,250,Bella Suiza,OSM sports field
+UNILLANOS,4.0735,-73.5860,400,Universidad de los Llanos,OSM university
+COCUY,4.0490,-73.5997,300,El Cocuy,OSM place
+CECILIA,4.1068,-73.5924,400,La Cecilia,OSM place
+LLANERITA,4.0919,-73.4854,300,La Llanerita,OSM place
+SANTAROSA,4.0333,-73.4775,300,Santa Rosa,OSM place
+CENTRO,4.1492,-73.6365,120,Centro,OSM: Avenida Catama with Carrera 33
+VANGUARDIA,4.1690,-73.6135,900,Glorieta del Aeropuerto,OSM airport: the main road passes beside it

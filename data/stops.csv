@@ -1,0 +1,886 @@
+stop_id,stop_name,lat,lon,zone
+V0001,Súper Gas,4.157806,-73.661257,urbana
+V0002,Pompeya,4.063058,-73.396783,pompeya
+V0003,Calle 44 con Carrera 56,4.155809,-73.658798,urbana
+V0004,Los Cedros,4.154688,-73.656648,urbana
+V0005,Los Cedros,4.151483,-73.657369,urbana
+V0006,Mesetas,4.148108,-73.656439,urbana
+V0007,Francisco Arango Sede Mesetas,4.145305,-73.655222,urbana
+V0008,Calle 35 con Carrera 52,4.143265,-73.65154,urbana
+V0009,Calle 35 con Carrera 49,4.142817,-73.649255,urbana
+V0010,Calle 35 con Calle 35A,4.144926,-73.64562,urbana
+V0011,Calle 35 con Carrera 42,4.144606,-73.643091,urbana
+V0012,Calle 32 con Carrera 42,4.141719,-73.641519,urbana
+V0013,Carrera 43A con Carrera 43B,4.138989,-73.641601,urbana
+V0014,Calle 26C con Carrera 39,4.139941,-73.638342,urbana
+V0015,Calle 29 con Carrera 38,4.142523,-73.637847,urbana
+V0016,Calle 33A con Carrera 36,4.144772,-73.636487,urbana
+V0017,Calle 34A con Carrera 34A,4.146964,-73.637241,urbana
+V0018,Calle 36 con Carrera 34,4.148785,-73.638461,urbana
+V0019,Calle 39 con Carrera 33A,4.151471,-73.639588,urbana
+V0020,Calle 41 con Carrera 31,4.153747,-73.638379,urbana
+V0021,Avenida Alfonso López con Calle 40,4.154736,-73.635892,urbana
+V0022,Avenida Alfonso López con Calle 37A,4.151802,-73.634544,urbana
+V0023,Avenida Alfonso López con Carrera 31,4.148182,-73.635376,urbana
+V0024,Avenida 40 con Carrera 33,4.145555,-73.635475,urbana
+V0025,Calle 26B con Carrera 33,4.142555,-73.63306,urbana
+V0026,Calle 24 con Carrera 22,4.139501,-73.630717,urbana
+V0027,Calle 20 con Carrera 22,4.136611,-73.628596,urbana
+V0028,Calle 17 con Carrera 22,4.133794,-73.626381,urbana
+V0029,Carrera 22 - Sausalito,4.130943,-73.624214,urbana
+V0030,Calle 8 con Carrera 22,4.128418,-73.622284,urbana
+V0031,Calle 5 con Carrera 22,4.125679,-73.62019,urbana
+V0032,Carrera 22 - La Alborada,4.122826,-73.618024,urbana
+V0033,Glorieta de la FAC,4.120265,-73.615521,urbana
+V0034,Carrera 22 - Paintball park,4.118082,-73.61268,urbana
+V0035,Calle 8 Sur con Carrera 22,4.115933,-73.609979,urbana
+V0036,Calle 10A Sur con Carrera 22,4.114299,-73.607908,urbana
+V0037,Vía Juan Pablo II con Carrera 22,4.111767,-73.604827,urbana
+V0038,Carrera 22 - Pacande,4.109355,-73.602198,urbana
+V0039,La Cecilia,4.10735,-73.599277,urbana
+V0040,Carrera 22 - La Cecilia,4.105114,-73.596475,urbana
+V0041,Carrera 22 - La Cecilia,4.102874,-73.593677,urbana
+V0042,Carrera 22 - La Cecilia,4.100645,-73.590871,urbana
+V0043,Vía a Puerto López - Manaure,4.095017,-73.583897,cecilia
+V0044,Manaure,4.089423,-73.576893,apiay
+V0045,Manaure,4.086754,-73.568453,apiay
+V0046,Vía Vereda Apiay con Vía a Puerto López,4.085508,-73.55957,apiay
+V0047,Vía a Puerto López - La Maria,4.08396,-73.55077,apiay
+V0048,Vía Vereda La Llanerita con Vía a Puerto López,4.078954,-73.544082,apiay
+V0049,Vía a Puerto López - Rancho Chicha,4.073084,-73.537311,apiay
+V0050,Vía a Puerto López - Rancho Chicha,4.067234,-73.530524,suiza
+V0051,Vía a Puerto López - Rancho Chicha,4.063479,-73.522508,suiza
+V0052,Vía a Puerto López - Bella Suiza,4.061059,-73.51387,suiza
+V0053,Bella Suiza,4.058649,-73.50523,suiza
+V0054,Vía a Puerto López - Marsella,4.056367,-73.496554,suiza
+V0055,Marsella,4.05622,-73.487584,suiza
+V0056,Vía a Puerto López con Vía a Villavicencio,4.056114,-73.478614,santarosa
+V0057,La Libertad,4.056208,-73.469647,santarosa
+V0058,Vía a Puerto López - La Libertad,4.057181,-73.46073,santarosa
+V0059,La Portada,4.058121,-73.451809,santarosa
+V0060,Tanane,4.059043,-73.442886,pompeya
+V0061,Santa Helena,4.059995,-73.433967,pompeya
+V0062,Santa Helena,4.060895,-73.425042,pompeya
+V0063,Las Brisas,4.061839,-73.416121,pompeya
+V0064,Pompeya,4.062751,-73.407197,pompeya
+V0065,Pompeya,4.063148,-73.404712,pompeya
+V0066,Las Brisas,4.062216,-73.413633,pompeya
+V0067,Las Brisas,4.061284,-73.422555,pompeya
+V0068,Vía a Puerto López - Santa Helena,4.060378,-73.431479,pompeya
+V0069,Vía a Puerto López - Tanane,4.059448,-73.440402,pompeya
+V0070,La Portada,4.058503,-73.449322,santarosa
+V0071,La Libertad,4.057578,-73.458245,santarosa
+V0072,La Libertad,4.056603,-73.467161,santarosa
+V0073,Marsella,4.056189,-73.476099,santarosa
+V0074,Marsella,4.056313,-73.485069,suiza
+V0075,Vía a Puerto López - Marsella,4.05645,-73.494039,suiza
+V0076,Vía a Puerto López - Bella Suiza,4.058113,-73.502772,suiza
+V0077,Bella Suiza,4.060521,-73.511411,suiza
+V0078,Rancho Chicha,4.06292,-73.520052,suiza
+V0079,Rancho Chicha,4.065748,-73.528511,suiza
+V0080,Rancho Chicha,4.071543,-73.535325,apiay
+V0081,La Maria,4.077403,-73.542104,apiay
+V0082,Vía a Puerto López - La Maria,4.083189,-73.548954,apiay
+V0083,La Maria,4.085358,-73.557599,apiay
+V0084,Vía a Puerto López - Manaure,4.086604,-73.566482,apiay
+V0085,Vía a Puerto López - Manaure,4.088435,-73.575193,apiay
+V0086,Vía a Puerto López - Manaure,4.093885,-73.582279,cecilia
+V0087,La Cecilia,4.099507,-73.589258,cecilia
+V0088,La Cecilia,4.101749,-73.592053,urbana
+V0089,La Cecilia,4.103984,-73.594856,urbana
+V0090,Carrera 22 - La Cecilia,4.106216,-73.597664,urbana
+V0091,Las Gaviotas,4.108452,-73.600464,urbana
+V0092,Carrera 22 - Pacande,4.11077,-73.603177,urbana
+V0093,Carrera 22 - Pofa,4.113041,-73.605949,urbana
+V0094,Carrera 22 con Transversal 22,4.115136,-73.608519,urbana
+V0095,Carrera 22 - Quintas de Aguas Claras,4.117324,-73.611361,urbana
+V0096,Carrera 22 - Remansos de Rosablanca,4.119523,-73.614191,urbana
+V0097,Carrera 22 - La Alborada,4.121795,-73.61694,urbana
+V0098,Calle 4 con Carrera 22,4.124631,-73.619119,urbana
+V0099,Calle 5B con Carrera 22,4.126728,-73.62072,urbana
+V0100,Calle 8A con Carrera 22,4.129244,-73.622659,urbana
+V0101,Sausalito,4.132091,-73.624831,urbana
+V0102,Carrera 22 con Carrera 33 Bis,4.134931,-73.627019,urbana
+V0103,Calle 22 con Carrera 22,4.138002,-73.629342,urbana
+V0104,Calle 25 con Carrera 22,4.140663,-73.631319,urbana
+V0105,Avenida 40 con Avenida del Llano,4.144232,-73.634104,urbana
+V0106,Avenida 29 con Avenida Alfonso López,4.146531,-73.635582,urbana
+V0107,Avenida Alfonso López con Calle 36,4.150142,-73.634709,urbana
+V0108,Avenida Alfonso López con Calle 38A,4.153397,-73.634388,urbana
+V0109,Calle 40 con Transversal 27,4.156171,-73.634409,urbana
+V0110,Calle 40 con Carrera 32,4.152818,-73.638662,urbana
+V0111,Calle 38 con Carrera 34,4.15039,-73.640492,urbana
+V0112,Calle 37 con Carrera 36,4.148191,-73.640379,urbana
+V0113,Calle 37 con Carrera 41,4.145854,-73.642206,urbana
+V0114,Calle 35A con Carrera 42,4.146092,-73.644367,urbana
+V0115,Calle 35 - Comuna 2,4.143973,-73.647092,urbana
+V0116,Calle 35 con Carrera 50A,4.142892,-73.650343,urbana
+V0117,Mesetas,4.144627,-73.653387,urbana
+V0118,Francisco Arango Sede Mesetas,4.146165,-73.656049,urbana
+V0119,Mesetas,4.149585,-73.656667,urbana
+V0120,Union Puente Azotea - Los Cedros,4.152706,-73.657186,urbana
+V0121,Calle 44 con Carrera 55,4.155678,-73.657241,urbana
+V0122,San Antonio - El Brillante,4.116504,-73.561435,urbana
+V0123,Río Guayuriba,4.049713,-73.765441,cuncia
+V0124,Calle 14 con Carrera 44 Este,4.120017,-73.56163,urbana
+V0125,Calle 14 con Carrera 40A Este,4.12001,-73.565084,urbana
+V0126,Calle 16A con Calle 16B Sur,4.122618,-73.56553,urbana
+V0127,Calle 19 Sur - La Palma,4.125589,-73.567289,urbana
+V0128,Calle 21 Sur con Carrera 40 Este,4.129129,-73.567411,urbana
+V0129,Calle 20 Sur - La Palma,4.127326,-73.57046,urbana
+V0130,Calle 20 Sur - Kirpa,4.125713,-73.573613,urbana
+V0131,Avenida Los Maracos con Calle 20 Sur,4.1247,-73.576589,urbana
+V0132,Avenida Los Maracos - Marco Antonio Pinilla,4.127887,-73.578108,urbana
+V0133,Marco Antonio Pinilla,4.129069,-73.581424,urbana
+V0134,Avenida Los Maracos con Carrera 20 Este,4.129397,-73.585673,urbana
+V0135,Avenida Los Maracos con Carrera 15 Este,4.129729,-73.589226,urbana
+V0136,Avenida Los Maracos con Carrera 11 Este,4.12955,-73.592808,urbana
+V0137,Los Maracos,4.129159,-73.596375,urbana
+V0138,Avenida Los Maracos con Carrera 5 Este,4.129879,-73.599617,urbana
+V0139,Avenida Los Maracos con Carrera 3 Este,4.131106,-73.602854,urbana
+V0140,Avenida Los Maracos con Carrera 2,4.132374,-73.606211,urbana
+V0141,Calle 8 con Carrera 7,4.130887,-73.608692,urbana
+V0142,Calle 8 con Carrera 10B,4.131327,-73.611965,urbana
+V0143,Avenida Los Maracos con Carrera 12,4.133895,-73.613011,urbana
+V0144,Calle 20 con Carrera 12,4.137461,-73.61278,urbana
+V0145,Calle 25 con Carrera 12C,4.140213,-73.613902,urbana
+V0146,Calle 25A con Carrera 16,4.140511,-73.617228,urbana
+V0147,Calle 29 con Carrera 16,4.143579,-73.617098,urbana
+V0148,Calle 34 con Carrera 17,4.146676,-73.617212,urbana
+V0149,Avenida 19 con Avenida Catama,4.147725,-73.620052,urbana
+V0150,Avenida Catama con Carrera 20D,4.148277,-73.623597,urbana
+V0151,Avenida Catama con Carrera 22A,4.148803,-73.627144,urbana
+V0152,Avenida del Llano con Calle 37A,4.151323,-73.628332,urbana
+V0153,Avenida del Llano con Carrera 24,4.154799,-73.629709,urbana
+V0154,Calle 37E con Carrera 25,4.153683,-73.631014,urbana
+V0155,Avenida Alfonso López con Calle 38,4.153221,-73.634518,urbana
+V0156,Avenida Alfonso López con Calle 35A,4.149794,-73.634996,urbana
+V0157,Avenida 40 con Calle 27,4.142083,-73.63486,urbana
+V0158,Avenida 40 con Carrera 37,4.138473,-73.635678,urbana
+V0159,Avenida 40 con Calle 20,4.13579,-73.636378,urbana
+V0160,Avenida 40 con Calle 12B,4.131831,-73.637993,urbana
+V0161,Calle 7 con Carrera 48,4.127796,-73.638814,urbana
+V0162,Calle 7 con Carrera 52,4.128357,-73.642324,urbana
+V0163,Calle 8 con Carrera 40,4.128946,-73.640615,urbana
+V0164,Calle 6 con Carrera 50,4.126774,-73.641546,urbana
+V0165,Carrera 48 con Carrera 50,4.122364,-73.643726,urbana
+V0166,Carrera 48 - Llano Lindo,4.119246,-73.645481,urbana
+V0167,Calle 11 Sur con Carrera 48,4.116272,-73.648428,urbana
+V0168,Serramonte,4.114003,-73.651201,urbana
+V0169,Calle 17 Sur con Carrera 48,4.111509,-73.653378,urbana
+V0170,Calle 21 Sur con Carrera 48,4.107865,-73.655576,urbana
+V0171,Carrera 48 con Transversal 48,4.104832,-73.657095,urbana
+V0172,Calle 29A Sur con Carrera 48,4.101694,-73.658686,urbana
+V0173,Carrera 48 - Hostal Las Palmeras,4.098632,-73.660515,urbana
+V0174,Rincón de las Lomas,4.095736,-73.662629,urbana
+V0175,Carrera 39 con Carrera 48,4.092172,-73.665948,urbana
+V0176,Carrera 48 - Hotel campestre (San Mateo),4.089931,-73.668744,urbana
+V0177,Glorieta de Porfía con Carrera 48,4.088443,-73.670836,urbana
+V0178,Vía a Acacías con Carrera 48,4.086328,-73.673528,urbana
+V0179,Vía a Acacías - Gramalote,4.084198,-73.676405,urbana
+V0180,Vía a Acacías - Gramalote,4.082121,-73.679328,urbana
+V0181,Vía a Acacías - Gramalote,4.080689,-73.682588,urbana
+V0182,Vía a Acacías - San Cipriano,4.08003,-73.686013,urbana
+V0183,Vía a Acacías - La Nora,4.080263,-73.689594,urbana
+V0184,La Nora,4.080028,-73.69318,urbana
+V0185,Vía a Acacías - Benposta,4.079711,-73.696755,urbana
+V0186,San Luis de Ocoa,4.079398,-73.700329,urbana
+V0187,Vía a Acacías - San Luis de Ocoa,4.079038,-73.703906,urbana
+V0188,Vía a Acacías - San Luis de Ocoa,4.077784,-73.707275,urbana
+V0189,San Luis de Ocoa,4.074517,-73.70868,urbana
+V0190,El Higueron,4.066413,-73.712172,cuncia
+V0191,El Higueron,4.059012,-73.717215,cuncia
+V0192,Marupiara,4.054211,-73.724571,cuncia
+V0193,Vía a Acacías - La Cuncia,4.051349,-73.732996,cuncia
+V0194,Vía a Acacías con Carrera 14,4.050722,-73.741606,cuncia
+V0195,La Cuncia,4.050275,-73.750575,cuncia
+V0196,Vía a Acacías - La Cuncia,4.049213,-73.759341,cuncia
+V0197,Vía a Acacías - La Cuncia,4.049227,-73.756847,cuncia
+V0198,Vía a Acacías - La Cuncia,4.050307,-73.748082,cuncia
+V0199,Vía a Acacías con Carrera 11,4.050062,-73.740504,cuncia
+V0200,La Cuncia,4.051512,-73.731727,cuncia
+V0201,Marupiara,4.054671,-73.723378,cuncia
+V0202,El Higueron,4.059993,-73.716397,cuncia
+V0203,Vía a Acacías - El Higueron,4.067392,-73.711351,cuncia
+V0204,Vía a Acacías - San Luis de Ocoa,4.075706,-73.708213,urbana
+V0205,Vía a Acacías - Escuela Nueva Betania,4.078229,-73.706083,urbana
+V0206,San Luis de Ocoa,4.079068,-73.702624,urbana
+V0207,La Nora,4.079381,-73.699049,urbana
+V0208,Benposta,4.079697,-73.695475,urbana
+V0209,La Nora,4.080016,-73.691901,urbana
+V0210,La Nora,4.080053,-73.688331,urbana
+V0211,Vía a Acacías - San Cipriano,4.079835,-73.684744,urbana
+V0212,Gramalote,4.081045,-73.681359,urbana
+V0213,Vía a Acacías - Gramalote,4.082755,-73.678217,urbana
+V0214,Vía a Acacías - Gramalote,4.084842,-73.675301,urbana
+V0215,Vía a Acacías con Carrera 48,4.086347,-73.6733,urbana
+V0216,Glorieta de Porfía con Carrera 43,4.088217,-73.670299,urbana
+V0217,Carrera 40 con Carrera 48,4.091289,-73.666648,urbana
+V0218,Calle 40 Sur con Carrera 48,4.093173,-73.664254,urbana
+V0219,Carrera 48 - Hotel San Andre,4.096044,-73.662103,urbana
+V0220,Calle 31 Sur con Carrera 48,4.099611,-73.659547,urbana
+V0221,Calle 29A Sur con Carrera 48,4.101688,-73.658405,urbana
+V0222,Calle 25 Sur con Carrera 48,4.104252,-73.656731,urbana
+V0223,Calle 21 Sur con Carrera 48,4.107689,-73.655373,urbana
+V0224,Calle 17 Sur con Carrera 48,4.11146,-73.65313,urbana
+V0225,Serramonte,4.11407,-73.650748,urbana
+V0226,Calle 11 Sur con Carrera 48,4.116083,-73.648285,urbana
+V0227,Carrera 48 - Llano Lindo,4.118501,-73.645632,urbana
+V0228,Carrera 48 - CAI Fundadores,4.120255,-73.642786,urbana
+V0229,Anillo Vial con Avenida 40,4.122654,-73.64073,urbana
+V0230,Avenida 40 - Centro Industrial y de Servicios,4.125776,-73.638965,urbana
+V0231,Avenida 40 con Calle 11,4.129768,-73.637944,urbana
+V0232,Avenida 40 con Calle 16,4.134231,-73.636418,urbana
+V0233,Avenida 40 con Carrera 37,4.138464,-73.635278,urbana
+V0234,Avenida 40 con Transversal 33A,4.142637,-73.634461,urbana
+V0235,Avenida 40 con Carrera 33,4.145759,-73.63539,urbana
+V0236,Avenida Catama con Carrera 32,4.149249,-73.63661,urbana
+V0237,Avenida Catama con Carrera 27,4.148695,-73.633055,urbana
+V0238,Avenida Catama con Carrera 24,4.149062,-73.62941,urbana
+V0239,Avenida Catama con Calle 29,4.148383,-73.625904,urbana
+V0240,Avenida Catama con Carrera 20A,4.147848,-73.622355,urbana
+V0241,Avenida Catama con Carrera 18,4.147315,-73.618807,urbana
+V0242,Calle 31A con Carrera 17,4.14515,-73.617851,urbana
+V0243,Calle 25D con Carrera 17,4.141936,-73.618494,urbana
+V0244,Calle 24 con Carrera 16,4.139564,-73.617586,urbana
+V0245,Calle 24 con Carrera 12C,4.139116,-73.614138,urbana
+V0246,Calle 24 con Carrera 10,4.138862,-73.610423,urbana
+V0247,Calle 18 con Carrera 8,4.136422,-73.608943,urbana
+V0248,Calle 15C con Carrera 7,4.133644,-73.608306,urbana
+V0249,Anillo Vial con Avenida Los Maracos,4.131873,-73.605506,urbana
+V0250,Avenida Los Maracos con Glorieta Quintas de Morelia,4.130478,-73.601777,urbana
+V0251,Avenida Los Maracos con Carrera 6 Este,4.129066,-73.598181,urbana
+V0252,Avenida Los Maracos,4.129261,-73.594659,urbana
+V0253,Avenida Los Maracos con Carrera 13 Este,4.129422,-73.591078,urbana
+V0254,Avenida Los Maracos con Carrera 18 Este,4.129577,-73.587504,urbana
+V0255,Avenida Los Maracos - Marco Antonio Pinilla,4.128993,-73.583968,urbana
+V0256,Avenida Los Maracos - Marco Antonio Pinilla,4.128741,-73.580389,urbana
+V0257,Avenida Los Maracos - Marco Antonio Pinilla,4.126864,-73.57755,urbana
+V0258,Avenida Los Maracos con Calle 20 Sur,4.12459,-73.576463,urbana
+V0259,Kirpa,4.125756,-73.573089,urbana
+V0260,Calle 20 Sur con Calle 21 Sur,4.128025,-73.569176,urbana
+V0261,Calle 21 - Mega Colegio Minuto de Dios,4.127821,-73.56757,urbana
+V0262,La Palma,4.124739,-73.566925,urbana
+V0263,Calle 16A con Calle 16B Sur,4.122645,-73.565655,urbana
+V0264,Calle 14 con Carrera 40A Este,4.11988,-73.564846,urbana
+V0265,Calle 14 con Carrera 44 Este,4.119836,-73.561564,urbana
+V0266,Santa Rosa,4.033302,-73.477445,santarosa
+V0267,Suria,4.047233,-73.478821,santarosa
+V0268,Vía a Villavicencio - Suria,4.038495,-73.478896,santarosa
+V0269,Calle 21 Sur - Caños Negros,4.1304,-73.566292,urbana
+V0270,Calle 21 Sur con Calle 35,4.133392,-73.565441,urbana
+V0271,Calle 35 - Caños Negros,4.134686,-73.568797,urbana
+V0272,Morichal,4.135798,-73.572211,urbana
+V0273,Avenida Catama con Glorieta Flora de La Vida,4.136383,-73.574391,urbana
+V0274,Avenida Catama - Morichal,4.137138,-73.577879,urbana
+V0275,Avenida Catama - Morichal,4.137837,-73.581398,urbana
+V0276,Avenida Catama con Carrera 20 Este,4.137198,-73.584695,urbana
+V0277,Avenida Catama con Carrera 16 Este,4.137669,-73.588186,urbana
+V0278,Calle 32 con Carrera 15 Este,4.134949,-73.589373,urbana
+V0279,Calle 26B con Carrera 15 Este,4.131387,-73.589235,urbana
+V0280,Avenida Los Maracos con Carrera 13 Este,4.129624,-73.591059,urbana
+V0281,Avenida Los Maracos,4.129484,-73.594648,urbana
+V0282,Calle 34 con Carrera 38,4.145436,-73.639096,urbana
+V0283,Calle 29 con Carrera 38,4.142323,-73.637986,urbana
+V0284,Calle 26 con Carrera 38,4.138936,-73.636828,urbana
+V0285,Avenida 15 con Carrera 40,4.134757,-73.63895,urbana
+V0286,Avenida 15 con Carrera 48,4.133598,-73.63616,urbana
+V0287,Avenida 15 con Carrera 44A,4.132466,-73.632899,urbana
+V0288,Avenida 15 con Carrera 36,4.131334,-73.629494,urbana
+V0289,Avenida 15 con Carrera 33A,4.131719,-73.626385,urbana
+V0290,Calle 21 Sur - Pacande,4.114893,-73.603744,urbana
+V0291,Calle 20 Sur con Calle 21 Sur,4.115797,-73.599749,urbana
+V0292,Calle 14 Sur con Carrera 8C Este,4.118694,-73.598915,urbana
+V0293,Calle 18 Sur con Carrera 10 Este,4.117356,-73.598148,urbana
+V0294,Calle 20 Sur con Carrera 12A Este,4.116494,-73.595923,urbana
+V0295,Calle 20 Sur con Carrera 14A Este,4.116252,-73.592414,urbana
+V0296,Calle 20 Sur con Carrera 14 Este,4.116566,-73.588698,urbana
+V0297,Calle 20 Sur con Carrera 19A Este,4.117961,-73.585418,urbana
+V0298,Calle 20 Sur - Kirpa,4.11963,-73.582246,urbana
+V0299,Calle 20 Sur - Kirpa,4.12154,-73.57922,urbana
+V0300,Calle 18B Sur con Carrera 40,4.125529,-73.565603,urbana
+V0301,Calle 17C Sur con Carrera 42 Este,4.124648,-73.563699,urbana
+V0302,Calle 15A con Carrera 42 Este,4.121069,-73.563702,urbana
+V0303,Betty Camacho,4.121908,-73.533073,urbana
+V0304,Puerto Naranjo,4.122264,-73.535741,urbana
+V0305,Puerto Naranjo,4.124499,-73.537199,urbana
+V0306,Puerto Naranjo,4.127994,-73.537114,urbana
+V0307,Puerto Naranjo,4.131404,-73.538191,urbana
+V0308,Puerto Naranjo,4.131825,-73.541753,urbana
+V0309,Puerto Naranjo,4.132189,-73.545322,urbana
+V0310,Calle 35 con Carrera 61 Este,4.132498,-73.548898,urbana
+V0311,Calle 35 - Concentración Caños Negros,4.13273,-73.552481,urbana
+V0312,Caños Negros,4.132872,-73.556067,urbana
+V0313,Calle 35 - Caños Negros,4.13289,-73.559657,urbana
+V0314,Calle 35 - Caños Negros,4.132998,-73.563242,urbana
+V0315,Calle 25 con Carrera 16,4.140453,-73.617477,urbana
+V0316,Avenida 19 con Calle 25,4.141252,-73.62094,urbana
+V0317,Calle 25 con Carrera 22,4.141833,-73.624457,urbana
+V0318,Calle 25E con Carrera 25,4.143465,-73.6268,urbana
+V0319,Calle 29 con Carrera 25,4.14647,-73.628749,urbana
+V0320,Avenida del Llano con Calle 36,4.149491,-73.628426,urbana
+V0321,Avenida del Llano con Calle 37C,4.153078,-73.628291,urbana
+V0322,Calle 15B con Carrera 42 Este,4.121519,-73.56358,urbana
+V0323,Calle 18 Sur con Carrera 42 Este,4.125098,-73.563571,urbana
+V0324,Calle 19 Sur con Carrera 39A Este,4.125969,-73.566429,urbana
+V0325,Anillo Vial con Calle 15B,4.132698,-73.604868,urbana
+V0326,Anillo Vial con Calle 18A,4.135955,-73.603744,urbana
+V0327,Anillo Vial con Calle 19,4.139074,-73.602635,urbana
+V0328,Anillo Vial con Avenida Catama,4.14274,-73.601405,urbana
+V0329,Avenida Catama con Carrera 4,4.144363,-73.604702,urbana
+V0330,Avenida Catama con Carrera 8,4.146184,-73.60811,urbana
+V0331,Avenida Catama con Carrera 12,4.146237,-73.611547,urbana
+V0332,Avenida Catama con Carrera 14A,4.146814,-73.615157,urbana
+V0333,Calle 36 con Carrera 33A,4.149244,-73.638245,urbana
+V0334,Avenida 40 con Carrera 38,4.137508,-73.636031,urbana
+V0335,Avenida 15 con Carrera 39,4.13434,-73.63767,urbana
+V0336,Avenida 19 con Diagonal 19,4.133934,-73.623429,urbana
+V0337,Avenida 19 - Parque de la Memoria Histórica,4.136894,-73.621651,urbana
+V0338,Avenida Los Maracos con Carrera 18,4.137625,-73.620274,urbana
+V0339,Avenida Los Maracos con Carrera 15D,4.135501,-73.617736,urbana
+V0340,Avenida Los Maracos con Carrera 12B,4.134522,-73.614173,urbana
+V0341,Avenida Los Maracos con Carrera 10A,4.132731,-73.61105,urbana
+V0342,Avenida Los Maracos con Carrera 6,4.132496,-73.607727,urbana
+V0343,Calle 26B con Carrera 15 Este,4.131332,-73.589088,urbana
+V0344,Calle 31 con Carrera 15 Este,4.134857,-73.589249,urbana
+V0345,Avenida Catama con Carrera 16 Este,4.137384,-73.588174,urbana
+V0346,Avenida Catama con Carrera 20 Este,4.136938,-73.584632,urbana
+V0347,Avenida Catama - Morichal,4.137527,-73.581268,urbana
+V0348,Avenida Catama - Morichal,4.136831,-73.577747,urbana
+V0349,Avenida Catama con Glorieta Flora de La Vida,4.135923,-73.57436,urbana
+V0350,Calle 35 - Caños Negros,4.135115,-73.570937,urbana
+V0351,Calle 35 - Caños Negros,4.13397,-73.56754,urbana
+V0352,Calle 21 Sur con Calle 35,4.133195,-73.565467,urbana
+V0353,Calle 21 Sur con Carrera 40 Este,4.129272,-73.56755,urbana
+V0354,Calle 19 Sur con Carrera 39A Este,4.125843,-73.566463,urbana
+V0355,Vía a Villavicencio - Suria,4.041478,-73.478751,santarosa
+V0356,Suria,4.050213,-73.478659,santarosa
+V0357,Covisán,4.140264,-73.585768,urbana
+V0358,Bella Suiza,4.065791,-73.503585,suiza
+V0359,Avenida Catama con Carrera 18 Este,4.137346,-73.586326,urbana
+V0360,Calle 34A con Carrera 15 Este,4.136832,-73.589236,urbana
+V0361,Calle 29A con Carrera 15 Este,4.133258,-73.589418,urbana
+V0362,Avenida Catama con Carrera 24,4.149376,-73.630411,urbana
+V0363,Calle 36 con Carrera 27,4.149962,-73.632814,urbana
+V0364,Calle 37E con Carrera 27,4.153552,-73.632621,urbana
+V0365,Bella Suiza,4.062153,-73.506129,suiza
+V0366,Villa Hermosa,4.103366,-73.619174,urbana
+V0367,Calle 37C con Carrera 24,4.152684,-73.629979,urbana
+V0368,Calle 21A Sur con Carrera 45A,4.105824,-73.652871,urbana
+V0369,Calle 20 Sur con Carrera 41,4.104972,-73.649376,urbana
+V0370,Calle 19A Sur con Carrera 38,4.104954,-73.64609,urbana
+V0371,Calle 20 Sur con Carrera 37,4.104362,-73.645331,urbana
+V0372,Calle 20 Sur con Carrera 35A,4.104263,-73.643881,urbana
+V0373,Divino Niño,4.104422,-73.640679,urbana
+V0374,Calle 8 Sur con Carrera 40,4.108276,-73.638878,urbana
+V0375,Carrera 38 con Diagonal 6 Sur,4.109579,-73.635807,urbana
+V0376,Calle 7 Sur con Carrera 36,4.108471,-73.632744,urbana
+V0377,El Rubí,4.105315,-73.632009,urbana
+V0378,El Rubí,4.101835,-73.631169,urbana
+V0379,Calle 16C Sur con Carrera 36,4.098891,-73.630402,urbana
+V0380,Vía Juan Pablo II - El Rubí,4.097555,-73.627593,urbana
+V0381,Vía Juan Pablo II - Santa Ana,4.099946,-73.624996,urbana
+V0382,Vía Juan Pablo II con Carrera 33,4.10228,-73.622345,urbana
+V0383,La Madrid,4.057919,-73.672901,urbana
+V0384,Avenida Catama con Calle 35,4.138121,-73.591876,urbana
+V0385,Santa Catalina,4.139507,-73.595077,urbana
+V0386,Villas de Alcarabán,4.141456,-73.598087,urbana
+V0387,Anillo Vial con Avenida Catama,4.14298,-73.601466,urbana
+V0388,Avenida 40 con Calle 16,4.134127,-73.636654,urbana
+V0389,Calle 50 Sur con Carrera 43,4.084954,-73.669341,urbana
+V0390,Calle 56 Sur con Carrera 43,4.081375,-73.669419,urbana
+V0391,Calle 65 Sur con Carrera 43,4.077796,-73.669475,urbana
+V0392,Calle 75 Sur con Carrera 43,4.074083,-73.669513,urbana
+V0393,Calle 83 Sur con Carrera 43,4.069698,-73.668973,urbana
+V0394,Calle 85 Sur con Carrera 45,4.067127,-73.669157,urbana
+V0395,Calle 85 Sur con Carrera 49,4.065694,-73.672134,urbana
+V0396,Calle 92 Sur con Carrera 49,4.063054,-73.670464,urbana
+V0397,Calle 92 Sur con Carrera 49,4.059449,-73.670121,urbana
+V0398,Avenida Los Maracos con Calle 20 Sur,4.12447,-73.57684,urbana
+V0399,Calle 20 Sur - Kirpa,4.121762,-73.579199,urbana
+V0400,Calle 20 Sur - Kirpa,4.119829,-73.58214,urbana
+V0401,Calle 20 Sur con Carrera 19A Este,4.118161,-73.585316,urbana
+V0402,Calle 20 Sur con Carrera 14 Este,4.116721,-73.588535,urbana
+V0403,Calle 20 Sur con Carrera 14A Este,4.116346,-73.592211,urbana
+V0404,Calle 20 Sur con Carrera 12A Este,4.116657,-73.595766,urbana
+V0405,Calle 12 Sur con Carrera 12 Este,4.119547,-73.595715,urbana
+V0406,Calle 13 Sur con Carrera 11 Este,4.119093,-73.596911,urbana
+V0407,Calle 20 Sur con Carrera 10A Este,4.11624,-73.598057,urbana
+V0408,Calle 21 Sur - Pacande,4.115592,-73.601587,urbana
+V0409,Pacande,4.114371,-73.604942,urbana
+V0410,Calle 34 con Carrera 33,4.147036,-73.636326,urbana
+V0411,Avenida del Llano con Carrera 27,4.146197,-73.631527,urbana
+V0412,Calle 26A con Carrera 27,4.143203,-73.629497,urbana
+V0413,Calle 25D con Carrera 25,4.143039,-73.62668,urbana
+V0414,Calle 24 con Carrera 24A,4.140572,-73.626334,urbana
+V0415,Calle 25 con Carrera 21,4.141534,-73.62367,urbana
+V0416,Calle 25 con Carrera 18,4.141137,-73.619992,urbana
+V0417,Calle 18 con Carrera 12,4.136919,-73.612942,urbana
+V0418,Calle 13 con Calle 14,4.133343,-73.613136,urbana
+V0419,Calle 8 con Carrera 10B,4.131188,-73.611689,urbana
+V0420,Calle 8 con Carrera 7,4.130835,-73.608582,urbana
+V0421,Caños Negros,4.132826,-73.561739,urbana
+V0422,Calle 35 - Caños Negros,4.132756,-73.558149,urbana
+V0423,Caños Negros,4.132686,-73.554565,urbana
+V0424,Calle 35 con Carrera 59 Este,4.132484,-73.550173,urbana
+V0425,Puerto Naranjo,4.132194,-73.546597,urbana
+V0426,Puerto Naranjo,4.131824,-73.543028,urbana
+V0427,Puerto Naranjo,4.131484,-73.539455,urbana
+V0428,Puerto Naranjo,4.129134,-73.537675,urbana
+V0429,Puerto Naranjo,4.125731,-73.536912,urbana
+V0430,Puerto Naranjo,4.122472,-73.53677,urbana
+V0431,La Llanerita,4.091843,-73.487044,llanerita
+V0432,Carrera 22 - La Cecilia,4.104264,-73.595406,urbana
+V0433,Carrera 22 - La Cecilia,4.102028,-73.592603,urbana
+V0434,Vía Vereda La Llanerita - La Maria,4.080358,-73.535163,apiay
+V0435,Vía Vereda La Llanerita con Vía a Puerto López,4.082156,-73.527479,suiza
+V0436,Vía a Puerto López - El Arbolito,4.084658,-73.51894,suiza
+V0437,Vía a Puerto López - El Arbolito,4.087696,-73.51066,suiza
+V0438,Vía a Puerto López - El Arbolito,4.089187,-73.501852,llanerita
+V0439,La Llanerita,4.092013,-73.493348,llanerita
+V0440,Avenida 15 con Carrera 35,4.131504,-73.627524,urbana
+V0441,Avenida 15 con Carrera 37C,4.132091,-73.630965,urbana
+V0442,Avenida 15 con Carrera 37J,4.133258,-73.6345,urbana
+V0443,Avenida 40 con Carrera 38,4.137683,-73.635925,urbana
+V0444,Calle 26C con Carrera 38,4.140474,-73.637149,urbana
+V0445,Calle 33 con Carrera 38,4.143729,-73.638281,urbana
+V0446,Calle 33B con Carrera 34,4.1456,-73.636465,urbana
+V0447,La Palma,4.12672,-73.568248,urbana
+V0448,Calle 21 con Carrera 8,4.137681,-73.608707,urbana
+V0449,Calle 36 con Carrera 18 Este,4.138721,-73.585819,urbana
+V0450,Vereda Apiay,4.091884,-73.555579,apiay
+V0451,Avenida Los Maracos con Carrera 9,4.132829,-73.609624,urbana
+V0452,Avenida Los Maracos con Carrera 15,4.135716,-73.616064,urbana
+V0453,Carrera 14A con Carrera 17A,4.135031,-73.619023,urbana
+V0454,Calle 12A con Carrera 18E,4.133939,-73.621294,urbana
+V0455,Avenida 19 con Diagonal 18A,4.13374,-73.624117,urbana
+V0456,Avenida Catama con Carrera 14A,4.146632,-73.61529,urbana
+V0457,Avenida Catama con Carrera 12,4.14594,-73.611759,urbana
+V0458,Avenida Catama con Carrera 8,4.14602,-73.608279,urbana
+V0459,Avenida Catama con Calle 34,4.144377,-73.605096,urbana
+V0460,Anillo Vial con Avenida Catama,4.142858,-73.601939,urbana
+V0461,Anillo Vial con Calle 25,4.138822,-73.603035,urbana
+V0462,Anillo Vial con Calle 18,4.135697,-73.604128,urbana
+V0463,Anillo Vial con Avenida Los Maracos,4.132055,-73.605375,urbana
+V0464,La Llanerita,4.091848,-73.494354,llanerita
+V0465,Vía a Puerto López - El Arbolito,4.089056,-73.502864,llanerita
+V0466,Vía a Puerto López - El Arbolito,4.087818,-73.511673,suiza
+V0467,El Arbolito,4.084467,-73.519942,suiza
+V0468,Vía Vereda La Llanerita con Vía a Puerto López,4.082234,-73.527703,suiza
+V0469,Vía Vereda La Llanerita - La Maria,4.08027,-73.536449,apiay
+V0470,Vía Vereda La Llanerita con Vía a Puerto López,4.07919,-73.544162,apiay
+V0471,Carrera 22 - La Cecilia,4.104837,-73.595923,urbana
+V0472,Carrera 22 - La Cecilia,4.107072,-73.598724,urbana
+V0473,Carrera 22 - Las Gaviotas,4.109388,-73.601442,urbana
+V0474,Vía Juan Pablo II con Carrera 22,4.111889,-73.604551,urbana
+V0475,Calle 92 Sur con Carrera 50,4.059087,-73.670665,urbana
+V0476,Calle 90 Sur con Carrera 49,4.0616,-73.669897,urbana
+V0477,Calle 87 Sur con Carrera 49,4.064888,-73.671316,urbana
+V0478,Calle 85 Sur con Carrera 46,4.066648,-73.670025,urbana
+V0479,Calle 84A Sur con Carrera 43,4.06859,-73.667832,urbana
+V0480,Calle 79 Sur con Carrera 43,4.072588,-73.669308,urbana
+V0481,Calle 69 Sur con Carrera 43,4.076167,-73.66925,urbana
+V0482,Calle 60 Sur con Carrera 43,4.079746,-73.669197,urbana
+V0483,Calle 51A Sur con Carrera 43,4.08346,-73.669138,urbana
+V0484,Calle 49 Sur con Carrera 43,4.086785,-73.669198,urbana
+V0485,Carrera 48 - Hotel campestre (San Mateo),4.089446,-73.668978,urbana
+V0486,Calle 26B con Carrera 35,4.140906,-73.633789,urbana
+V0487,Villas de Alcarabán,4.141427,-73.598642,urbana
+V0488,Avenida Catama - Santa Catalina,4.139506,-73.595613,urbana
+V0489,Avenida Catama con Calle 35,4.137867,-73.592025,urbana
+V0490,Avenida Catama con Carrera 18,4.147533,-73.618813,urbana
+V0491,Avenida 19 con Calle 31,4.145583,-73.620415,urbana
+V0492,Avenida 19 con Calle 25B,4.142054,-73.621007,urbana
+V0493,Avenida 19 con Calle 23,4.138524,-73.6216,urbana
+V0494,Avenida 19 con Carrera 18G,4.135001,-73.622511,urbana
+V0495,Avenida 19 con Diagonal 17,4.132985,-73.625115,urbana
+V0496,Avenida 15 con Carrera 39,4.134136,-73.637828,urbana
+V0497,Vía Juan Pablo II con Carrera 33,4.102349,-73.622492,urbana
+V0498,Vía Juan Pablo II - Santa Ana,4.099967,-73.625157,urbana
+V0499,Vía Juan Pablo II - El Rubí,4.097688,-73.627691,urbana
+V0500,Calle 16C Sur con Carrera 36,4.099024,-73.630309,urbana
+V0501,Calle 16 Sur con Carrera 36,4.10032,-73.630663,urbana
+V0502,El Rubí,4.103797,-73.631513,urbana
+V0503,Calle 8 Sur con Carrera 36,4.107464,-73.632287,urbana
+V0504,Calle 5 Sur con Carrera 36,4.110953,-73.633112,urbana
+V0505,Carrera 38 con Diagonal 6 Sur,4.109705,-73.635697,urbana
+V0506,Calle 8 Sur con Carrera 40,4.108593,-73.638863,urbana
+V0507,Hacienda Rosablanca,4.105349,-73.640383,urbana
+V0508,Calle 19 Sur con Carrera 38,4.105661,-73.645864,urbana
+V0509,Calle 19 Sur con Carrera 43,4.106494,-73.649576,urbana
+V0510,Calle 19 Sur con Carrera 45D,4.108063,-73.652798,urbana
+V0511,Bonaire,4.087166,-73.559555,apiay
+V0512,Calle 9 Sur con Carrera 9 Este,4.121059,-73.598072,urbana
+V0513,Calle 18 Sur con Carrera 9 Este,4.117524,-73.598721,urbana
+V0514,Calle 24A con Diagonal 23,4.140829,-73.629789,urbana
+V0515,Calle 26 con Carrera 34 Bis,4.140602,-73.632808,urbana
+V0516,Calle 26B con Carrera 36A,4.140096,-73.635794,urbana
+V0517,Avenida 19 con Calle 25,4.141086,-73.620922,urbana
+V0518,Avenida 19 con Calle 25J,4.144482,-73.620341,urbana
+V0519,Calle 26 con Carrera 22,4.14096,-73.631839,urbana
+V0520,Calle 22 con Carrera 22,4.137868,-73.629548,urbana
+V0521,Calle 14 Sur con Carrera 9 Este,4.118681,-73.598419,urbana
+V0522,Calle 19 Sur con Carrera 11 Este,4.11699,-73.597237,urbana
+V0523,Calle 20 Sur con Carrera 13A Este,4.116638,-73.594539,urbana
+V0524,Calle 20 Sur con Carrera 15 Este,4.116376,-73.590172,urbana
+V0525,La Reliquia,4.131733,-73.549079,urbana
+V0526,Anillo Vial - Comuna 5,4.12871,-73.606597,urbana
+V0527,Anillo Vial con Carrera 10A,4.12538,-73.610001,urbana
+V0528,Quintas de Aguas Claras,4.122813,-73.611522,urbana
+V0529,Anillo Vial - Quintas de Aguas Claras,4.12283,-73.61283,urbana
+V0530,Anillo Vial con Glorieta de Las FAC,4.120921,-73.615375,urbana
+V0531,Anillo Vial - Remansos de Rosablanca,4.119142,-73.618117,urbana
+V0532,Anillo Vial con Carrera 28A,4.117827,-73.622744,urbana
+V0533,Anillo Vial con Carrera 30,4.116792,-73.626178,urbana
+V0534,Anillo Vial con Carrera 34,4.115561,-73.63026,urbana
+V0535,Anillo Vial con Carrera 36,4.115895,-73.634039,urbana
+V0536,Anillo Vial - Villa Bolívar,4.117564,-73.637214,urbana
+V0537,Anillo Vial - Villa Bolívar,4.119419,-73.640265,urbana
+V0538,El Rubí,4.100412,-73.637136,urbana
+V0539,Calle 40 con Carrera 30A,4.153692,-73.637097,urbana
+V0540,Calle 40 con Carrera 33A,4.152101,-73.640004,urbana
+V0541,Calle 37C con Carrera 35,4.149372,-73.640506,urbana
+V0542,Carrera 38 con Carrera 39,4.146643,-73.640544,urbana
+V0543,Calle 33A con Carrera 38,4.144006,-73.638586,urbana
+V0544,Calle 26C con Carrera 38,4.140496,-73.637375,urbana
+V0545,Calle 29G Sur con Carrera 45,4.099661,-73.657024,urbana
+V0546,Calle 29 Sur con Carrera 44,4.100027,-73.654298,urbana
+V0547,Calle 26A Sur con Carrera 42,4.100912,-73.651946,urbana
+V0548,Calle 27 Sur con Carrera 39,4.099274,-73.650175,urbana
+V0549,Calle 28 Sur con Carrera 37,4.099269,-73.646114,urbana
+V0550,Calle 30 Sur con Carrera 34A,4.097831,-73.642992,urbana
+V0551,Calle 30 Sur con Calle 31A Sur,4.098249,-73.639772,urbana
+V0552,Carrera 43 - Villa Zulema,4.070582,-73.669596,urbana
+V0553,Villa Zulema,4.068949,-73.672749,urbana
+V0554,Anillo Vial con Carrera 48,4.123147,-73.642999,urbana
+V0555,Anillo Vial con Calle 1,4.122582,-73.645859,urbana
+V0556,Anillo Vial con Calle 1,4.122321,-73.645865,urbana
+V0557,Anillo Vial - CAI Fundadores,4.120699,-73.642667,urbana
+V0558,Anillo Vial - Villa Bolívar,4.118708,-73.6397,urbana
+V0559,Anillo Vial - Rosablanca Oriental,4.116911,-73.636592,urbana
+V0560,Anillo Vial con Carrera 36,4.115683,-73.634255,urbana
+V0561,Anillo Vial con Carrera 34,4.115239,-73.630379,urbana
+V0562,Anillo Vial con Carrera 30,4.116543,-73.626037,urbana
+V0563,Anillo Vial con Carrera 28A,4.11757,-73.622599,urbana
+V0564,Anillo Vial con Carrera 25,4.118629,-73.61903,urbana
+V0565,Anillo Vial con Glorieta de Las FAC,4.119781,-73.615701,urbana
+V0566,Anillo Vial - Quintas de Aguas Claras,4.122067,-73.613255,urbana
+V0567,Anillo Vial con Carrera 10A,4.125061,-73.609938,urbana
+V0568,Anillo Vial - Comuna 5,4.127446,-73.607258,urbana
+V0569,Anillo Vial con Calle 9A,4.130604,-73.605614,urbana
+V0570,Anillo Vial con Calle 17B,4.134874,-73.604117,urbana
+V0571,El Cocuy,4.049036,-73.599659,cocuy
+V0572,Manaure,4.089277,-73.577134,apiay
+V0573,Manaure,4.081321,-73.57766,unillanos
+V0574,Parroquia San Marcos,4.076121,-73.584624,unillanos
+V0575,Calle 6 con Carrera 2,4.069596,-73.591258,unillanos
+V0576,Carrera 2 - Barcelona,4.063003,-73.596897,cocuy
+V0577,Carrera 2 - El Cocuy,4.054308,-73.598429,cocuy
+V0578,Central de Abastos,4.121269,-73.610842,urbana
+V0579,Llanabastos,4.122029,-73.611826,urbana
+V0580,Avenida Catama con Carrera 4E,4.137883,-73.590144,urbana
+V0581,Avenida Catama - Santa Catalina,4.13856,-73.59361,urbana
+V0582,Avenida Catama - Villas de Alcarabán,4.140516,-73.596615,urbana
+V0583,Avenida Catama - Villas de Alcarabán,4.142425,-73.599658,urbana
+V0584,Anillo Vial con Avenida Catama,4.143067,-73.60181,urbana
+V0585,Calle 14B con Carrera 39,4.13078,-73.630852,urbana
+V0586,Calle 14 con Carrera 33A,4.129115,-73.629353,urbana
+V0587,Calle 11 con Carrera 31,4.126792,-73.628414,urbana
+V0588,Calle 7 con Carrera 29A,4.124636,-73.627221,urbana
+V0589,Calle 5A con Carrera 28,4.122771,-73.624896,urbana
+V0590,Calle 4D con Carrera 25,4.122998,-73.622335,urbana
+V0591,Calle 4D con Carrera 22,4.125017,-73.619678,urbana
+V0592,Anillo Vial con Glorieta de Las FAC,4.120221,-73.616037,urbana
+V0593,Calle 5A Sur con Carrera 25,4.115429,-73.618012,urbana
+V0594,Calle 10 Sur con Carrera 31,4.113149,-73.615078,urbana
+V0595,Calle 10 Sur con Carrera 29,4.113302,-73.613554,urbana
+V0596,Calle 9 Sur con Carrera 23A,4.114996,-73.61055,urbana
+V0597,Calle 83 Sur con Carrera 49,4.067528,-73.672989,urbana
+V0598,Villa Zulema,4.069489,-73.6712,urbana
+V0599,Calle 26B con Carrera 33,4.14263,-73.632864,urbana
+V0600,Calle 11 con Carrera 39,4.12751,-73.632255,urbana
+V0601,Calle 7B con Carrera 39,4.124133,-73.633449,urbana
+V0602,Calle 7 con Carrera 33,4.123374,-73.630985,urbana
+V0603,Calle 4D con Carrera 32,4.121336,-73.629346,urbana
+V0604,Calle 3C con Carrera 30B,4.119333,-73.627477,urbana
+V0605,Calle 3 con Carrera 28C,4.119223,-73.624624,urbana
+V0606,Calle 4 Sur con Carrera 36,4.112712,-73.633698,urbana
+V0607,Calle 41A con Carrera 18 Este,4.143725,-73.584752,urbana
+V0608,Avenida Colombia con Carrera 18 Este,4.147611,-73.583878,urbana
+V0609,Calle 47 con Carrera 15 Este,4.148453,-73.588239,urbana
+V0610,Calle 47 con Carrera 13 Este,4.148809,-73.590441,urbana
+V0611,Comuna 4,4.149512,-73.593959,urbana
+V0612,Comuna 4,4.149772,-73.597538,urbana
+V0613,Comuna 4,4.149772,-73.601127,urbana
+V0614,Carrera 4A con Carrera 6,4.150951,-73.602718,urbana
+V0615,Calle 39C con Carrera 6,4.148481,-73.604779,urbana
+V0616,Calle 39 con Carrera 7C,4.148625,-73.6074,urbana
+V0617,Calle 39 con Carrera 9,4.14911,-73.608983,urbana
+V0618,Calle 39 con Carrera 13A,4.149708,-73.612494,urbana
+V0619,Calle 40A con Carrera 15,4.151408,-73.614401,urbana
+V0620,Calle 39A con Carrera 17,4.151204,-73.616261,urbana
+V0621,Calle 39 con Carrera 19A,4.151547,-73.61925,urbana
+V0622,Calle 40 con Carrera 20A,4.153035,-73.621345,urbana
+V0623,Calle 37 con Carrera 20C,4.150396,-73.622768,urbana
+V0624,Avenida Catama con Carrera 20,4.148,-73.621673,urbana
+V0625,Avenida Catama con Carrera 21B,4.148504,-73.625099,urbana
+V0626,Carrera 26 con Diagonal 23,4.14066,-73.62869,urbana
+V0627,Calle 23 con Carrera 23,4.139257,-73.625447,urbana
+V0628,Calle 23 con Carrera 19A,4.138663,-73.621949,urbana
+V0629,Carrera 2 - El Cocuy,4.057547,-73.597802,cocuy
+V0630,Carrera 2 - Barcelona,4.065016,-73.594438,unillanos
+V0631,Calle 7 con Carrera 2,4.071414,-73.589777,unillanos
+V0632,Parroquia San Marcos,4.077129,-73.582913,unillanos
+V0633,Manaure,4.082883,-73.576442,unillanos
+V0634,Manaure,4.090757,-73.578364,apiay
+V0635,Manaure,4.096347,-73.585369,cecilia
+V0636,Charrascal,4.086307,-73.658577,urbana
+V0637,Calle 53 Sur con Carrera 41,4.082648,-73.668015,urbana
+V0638,Calle 54 Sur con Carrera 35,4.082874,-73.664523,urbana
+V0639,Calle 59 Sur con Carrera 32,4.081403,-73.662575,urbana
+V0640,Calle 55 Sur con Carrera 30,4.082727,-73.661362,urbana
+V0641,Calle 52 Sur con Carrera 27,4.084572,-73.659194,urbana
+V0642,Carrera 50 - Villa Zulema,4.070786,-73.674278,urbana
+V0643,Calle 69 Sur con Carrera 50,4.074035,-73.675772,urbana
+V0644,Calle 69 Sur con Carrera 46B,4.075976,-73.672813,urbana
+V0645,Calle 69 Sur con Carrera 43,4.076152,-73.669475,urbana
+V0646,Calle 23A con Carrera 19A,4.139233,-73.621795,urbana
+V0647,Calle 23 con Carrera 23,4.139366,-73.625377,urbana
+V0648,Carrera 22 con Transversal 23,4.135964,-73.627801,urbana
+V0649,Calle 27 con Carrera 40,4.140666,-73.639297,urbana
+V0650,Calle 24 con Carrera 40,4.137548,-73.638276,urbana
+V0651,Calle 12B con Carrera 47D,4.131368,-73.637298,urbana
+V0652,Calle 11A con Carrera 46,4.129414,-73.635707,urbana
+V0653,Calle 10 con Carrera 44,4.127156,-73.634389,urbana
+V0654,Calle 7 Sur con Carrera 35,4.108933,-73.630567,urbana
+V0655,Calle 5 Sur con Carrera 34,4.111349,-73.629578,urbana
+V0656,Anillo Vial con Carrera 34,4.115274,-73.630109,urbana
+V0657,Calle 2 Sur con Carrera 28A,4.116496,-73.622569,urbana
+V0658,Calle 2 con Carrera 28C,4.118341,-73.624207,urbana
+V0659,Calle 3 con Carrera 29,4.119038,-73.625824,urbana
+V0660,Calle 3C con Carrera 32,4.119082,-73.628613,urbana
+V0661,Calle 6 con Carrera 32,4.122542,-73.629531,urbana
+V0662,Calle 7 con Carrera 33C,4.123171,-73.63219,urbana
+V0663,Calle 9 con Carrera 39,4.125656,-73.632779,urbana
+V0664,Calle 13 con Carrera 39,4.128754,-73.631655,urbana
+V0665,Calle 44 con Carrera 52A,4.156057,-73.655426,urbana
+V0666,Calle 44 con Carrera 47,4.156989,-73.651971,urbana
+V0667,Calle 41D con Calle 44,4.158691,-73.648738,urbana
+V0668,Calle 44 con Carrera 36,4.159275,-73.645426,urbana
+V0669,Calle 44 con Carrera 34,4.158601,-73.641916,urbana
+V0670,Glorieta La Grama con Calle 44,4.157464,-73.638655,urbana
+V0671,Calle 35 con Carrera 38,4.145947,-73.639681,urbana
+V0672,Calle 3D con Carrera 28E,4.120714,-73.625352,urbana
+V0673,Calle 4 con Carrera 31B,4.120129,-73.628774,urbana
+V0674,Calle 36 con Carrera 20E,4.14994,-73.623643,urbana
+V0675,Calle 39A con Carrera 20C,4.152377,-73.622215,urbana
+V0676,Calle 40 con Carrera 19B,4.152458,-73.619361,urbana
+V0677,Calle 37C con Carrera 18,4.15048,-73.618141,urbana
+V0678,Calle 39 con Carrera 17,4.150683,-73.616224,urbana
+V0679,Calle 39 con Carrera 13A,4.149627,-73.612762,urbana
+V0680,Calle 39 con Carrera 9,4.148987,-73.608923,urbana
+V0681,Calle 39 con Carrera 7C,4.148504,-73.607443,urbana
+V0682,Calle 39C con Carrera 6,4.148434,-73.60466,urbana
+V0683,Carrera 4A con Carrera 6,4.151063,-73.602667,urbana
+V0684,Comuna 4,4.149646,-73.601241,urbana
+V0685,Comuna 4,4.149646,-73.597652,urbana
+V0686,Carrera 9 Este - Comuna 4,4.14941,-73.594096,urbana
+V0687,Calle 47 con Carrera 13 Este,4.14868,-73.590444,urbana
+V0688,Calle 47 con Carrera 15 Este,4.148325,-73.588242,urbana
+V0689,Avenida Colombia con Calle 47,4.147827,-73.58415,urbana
+V0690,Calle 42A con Carrera 18 Este,4.144652,-73.58465,urbana
+V0691,Calle 30 Sur con Calle 31A Sur,4.098247,-73.639896,urbana
+V0692,Calle 30 Sur con Carrera 34B,4.098022,-73.643291,urbana
+V0693,Calle 27 Sur con Carrera 37,4.099739,-73.646068,urbana
+V0694,Calle 26A Sur con Carrera 38B,4.100015,-73.648737,urbana
+V0695,Calle 26A Sur con Carrera 41,4.100508,-73.651504,urbana
+V0696,Calle 26 Sur con Carrera 44,4.102079,-73.653381,urbana
+V0697,Calle 29G Sur con Carrera 44,4.098927,-73.65505,urbana
+V0698,Calle 30a Sur con Carrera 46,4.099315,-73.657813,urbana
+V0699,Bioparque Los Ocarros,4.185325,-73.609023,aeropuerto
+V0700,Calle 18 Sur con Carrera 25,4.104199,-73.617024,urbana
+V0701,Calle 23 Sur con Carrera 25,4.100844,-73.615427,urbana
+V0702,Carrera 25 - Quintas de San Fernando,4.097606,-73.613901,urbana
+V0703,Calle 23 Sur con Carrera 25,4.10072,-73.615228,urbana
+V0704,Calle 18 Sur con Carrera 25,4.104197,-73.616883,urbana
+V0705,Vía Juan Pablo II - Santa Ana,4.103423,-73.619308,urbana
+V0706,Calle 39B con Transversal 25,4.155607,-73.632277,urbana
+V0707,Brisas del Guataquía,4.157969,-73.629848,urbana
+V0708,Vía a Restrepo - El Cairo,4.160785,-73.627632,urbana
+V0709,Vía a Restrepo - El Cairo,4.163571,-73.625378,urbana
+V0710,Vía a Restrepo - El Cairo,4.170818,-73.6205,aeropuerto
+V0711,El Cairo,4.177429,-73.614505,aeropuerto
+V0712,Vía a Restrepo - El Cairo,4.178884,-73.61323,aeropuerto
+V0713,Vía a Restrepo - El Cairo,4.172444,-73.619455,aeropuerto
+V0714,Vía a Restrepo - El Cairo,4.165257,-73.624453,urbana
+V0715,El Cairo,4.162384,-73.626579,urbana
+V0716,Brisas del Guataquía,4.159583,-73.628814,urbana
+V0717,Vía a Restrepo con Carrera 24 Bis,4.156658,-73.631115,urbana
+V0718,Calle 38 con Carrera 25,4.154484,-73.631258,urbana
+V0719,Calle 6 con Carrera 33B,4.12215,-73.631336,urbana
+V0720,Calle 11 con Carrera 42,4.128297,-73.633326,urbana
+V0721,Calle 36 con Carrera 38,4.146554,-73.640103,urbana
+V0722,Calle 52 Sur con Carrera 28,4.084311,-73.660015,urbana
+V0723,Calle 58 Sur con Carrera 30,4.081786,-73.661472,urbana
+V0724,Calle 56 Sur con Carrera 32,4.082349,-73.662633,urbana
+V0725,Calle 54 Sur con Carrera 36,4.082836,-73.665338,urbana
+V0726,Calle 18 Sur con Carrera 11 Este,4.117355,-73.597049,urbana
+V0727,Calle 9 Sur con Carrera 11A Sur,4.120589,-73.596374,urbana
+V0728,Calle 17 Sur con Carrera 12 Este,4.117722,-73.596208,urbana
+V0729,Calle 25 con Carrera 34 Bis,4.139914,-73.632178,urbana
+V0730,Calle 10 con Carrera 18G,4.132072,-73.620533,urbana
+V0731,Calle 6B con Carrera 19,4.130083,-73.618947,urbana
+V0732,Calle 4B con Carrera 19,4.127262,-73.616738,urbana
+V0733,Calle 4 con Carrera 14,4.12854,-73.613961,urbana
+V0734,Calle 3B con Carrera 10A,4.128225,-73.611692,urbana
+V0735,Calle 26C con Carrera 21D,4.147274,-73.624985,urbana
+V0736,Calle 30 con Carrera 25,4.146961,-73.628966,urbana
+V0737,Avenida del Llano con Carrera 27,4.146202,-73.631529,urbana
+V0738,Avenida Alfonso López con Calle 41,4.155809,-73.636664,urbana
+V0739,Calle 44 con Carrera 31,4.158023,-73.639418,urbana
+V0740,Calle 44 con Carrera 35A,4.159022,-73.643009,urbana
+V0741,Calle 44 con Carrera 38,4.159401,-73.646449,urbana
+V0742,Calle 44 con Carrera 45,4.157767,-73.64998,urbana
+V0743,Calle 44 con Carrera 50,4.1568,-73.6534,urbana
+V0744,Calle 9 Sur con Carrera 25A,4.114173,-73.612207,urbana
+V0745,Calle 12 Sur con Carrera 30,4.112288,-73.614414,urbana
+V0746,Calle 6 Sur con Carrera 23B,4.115398,-73.616388,urbana
+V0747,Calle 4 Sur con Carrera 25,4.11693,-73.618431,urbana
+V0748,Anillo Vial - Remansos de Rosablanca,4.118996,-73.617252,urbana
+V0749,Calle 3D con Calle 4D,4.120844,-73.624946,urbana
+V0750,Calle 5B con Carrera 27,4.123153,-73.624519,urbana
+V0751,Calle 6A con Carrera 29A,4.123965,-73.626631,urbana
+V0752,Calle 11A con Transversal 25B,4.126956,-73.627905,urbana
+V0753,Calle 14 con Carrera 33A,4.129319,-73.629526,urbana
+V0754,Calle 21 Sur con Carrera 45,4.105933,-73.652402,urbana
+V0755,Calle 20 Sur con Carrera 45,4.106633,-73.65215,urbana
+V0756,El Buque,4.138788,-73.642573,urbana
+V0757,Calle 33B con Carrera 40,4.144287,-73.64056,urbana
+V0758,Calle 27 con Carrera 40,4.140908,-73.639378,urbana
+V0759,Calle 26C con Carrera 43A,4.139401,-73.641346,urbana
+V0760,Calle 22 con Carrera 35,4.136835,-73.63096,urbana
+V0761,Calle 21 con Carrera 37,4.134766,-73.632304,urbana
+V0762,Calle 18 con Carrera 37F,4.133417,-73.631845,urbana
+V0763,Calle 14 con Carrera 31,4.12866,-73.628075,urbana
+V0764,Calle 56 Sur con Carrera 31,4.082341,-73.662026,urbana
+V0765,Calle 60 Sur con Carrera 32,4.080661,-73.6623,urbana
+V0766,Calle 54A Sur con Carrera 34,4.082824,-73.663904,urbana
+V0767,Calle 53 Sur con Carrera 39,4.082788,-73.667409,urbana
+V0768,El Virrey,4.157081,-73.655934,urbana
+V0769,Calle 47 con Carrera 51,4.158991,-73.65448,urbana
+V0770,Calle 48 con Carrera 55,4.159787,-73.656437,urbana
+V0771,Calle 46A con Carrera 52,4.157767,-73.655059,urbana
+V0772,Calle 42 con Carrera 31,4.156763,-73.639873,urbana
+V0773,Calle 41 con Carrera 31,4.153811,-73.638325,urbana
+V0774,Calle 38 con Carrera 30A,4.152236,-73.635906,urbana
+V0775,Calle 35A con Carrera 31,4.149644,-73.635969,urbana
+V0776,Hospital Departamental,4.144548,-73.64408,urbana
+V0777,Avenida Alfonso López con Avenida Catama,4.148894,-73.634991,urbana
+V0778,Calle 37 con Calle 37C,4.150005,-73.639596,urbana
+V0779,Calle 37 con Carrera 38,4.146911,-73.640802,urbana
+V0780,Calle 12 con Carrera 42 Este,4.118379,-73.563578,urbana
+V0781,Calle 14B con Carrera 40A Este,4.120682,-73.564942,urbana
+V0782,Calle 16 con Carrera 7,4.13412,-73.608151,urbana
+V0783,Calle 18 con Carrera 9,4.136516,-73.609543,urbana
+V0784,Avenida del Llano con Carrera 29,4.145306,-73.632383,urbana
+V0785,Avenida del Llano con Calle 31,4.147299,-73.629402,urbana
+V0786,Avenida del Llano con Calle 39D,4.157286,-73.632654,urbana
+V0787,Avenida del Llano con Calle 41A,4.158978,-73.635689,urbana
+V0788,Calle 42 con Carrera 33,4.157329,-73.641481,urbana
+V0789,Calle 44 con Carrera 35C,4.159079,-73.644145,urbana
+V0790,Calle 46 con Carrera 37,4.161003,-73.645916,urbana
+V0791,Calle 47 con Carrera 40,4.161134,-73.648545,urbana
+V0792,Calle 48A con Carrera 45,4.161182,-73.651227,urbana
+V0793,Calle 48 con Carrera 51,4.159558,-73.65446,urbana
+V0794,Calle 37B con Carrera 27,4.152204,-73.632614,urbana
+V0795,Mesetas,4.145424,-73.654802,urbana
+V0796,Mesetas,4.14773,-73.656241,urbana
+V0797,Los Cedros,4.1512,-73.657042,urbana
+V0798,Los Cedros,4.154257,-73.656618,urbana
+V0799,Calle 53 Sur con Carrera 35,4.083256,-73.664475,urbana
+V0800,Calle 56 Sur con Carrera 31,4.08229,-73.661887,urbana
+V0801,Calle 19 Sur con Transversal 36,4.104716,-73.643148,urbana
+V0802,Calle 26A con Carrera 34 Bis,4.140939,-73.633098,urbana
+V0803,Aeropuerto Vanguardia,4.16989,-73.615039,aeropuerto
+V0804,Villa Ortiz,4.114449,-73.63389,urbana
+V0805,Calle 33B con Carrera 41,4.143791,-73.641361,urbana
+V0806,Calle 14B con Carrera 25A,4.129558,-73.62794,urbana
+V0807,Calle 15A con Carrera 36,4.132078,-73.62847,urbana
+V0808,Calle 20 Bis con Carrera 36,4.134916,-73.630657,urbana
+V0809,Calle 24 con Carrera 36,4.137549,-73.633046,urbana
+V0810,Calle 2B con Carrera 32,4.117859,-73.628373,urbana
+V0811,Calle 3 con Carrera 28F,4.119039,-73.625322,urbana
+V0812,Anillo Vial con Carrera 28C,4.117462,-73.624097,urbana
+V0813,Calle 3B con Carrera 10A,4.128159,-73.611552,urbana
+V0814,Calle 3E con Calle 4,4.128875,-73.613758,urbana
+V0815,Calle 4A con Carrera 19,4.127051,-73.616412,urbana
+V0816,Calle 6A con Carrera 19,4.129872,-73.618621,urbana
+V0817,Calle 12 con Carrera 17,4.132862,-73.618939,urbana
+V0818,Carrera 26 con Diagonal 23,4.140759,-73.628605,urbana
+V0819,Avenida Catama con Carrera 25,4.148985,-73.63117,urbana
+V0820,Avenida Catama con Calle 31,4.148722,-73.627688,urbana
+V0821,Avenida Catama con Carrera 20C,4.148117,-73.624145,urbana
+V0822,Avenida Catama con Carrera 19A,4.147603,-73.62073,urbana
+V0823,Calle 34A con Carrera 17,4.147032,-73.61739,urbana
+V0824,Calle 28A con Carrera 17,4.143568,-73.618276,urbana
+V0825,Calle 25D con Carrera 16,4.141446,-73.617123,urbana
+V0826,Calle 24 con Carrera 15,4.139241,-73.616079,urbana
+V0827,Calle 24 con Carrera 12,4.139018,-73.612633,urbana
+V0828,Calle 23 con Carrera 9A,4.138239,-73.609533,urbana
+V0829,Calle 15B con Carrera 40A Este,4.121413,-73.565063,urbana
+V0830,Calle 12B con Carrera 42 Este,4.119142,-73.563706,urbana
+V0831,Calle 35A con Carrera 20D,4.148575,-73.623688,urbana
+V0832,Calle 35 con Carrera 40,4.145498,-73.640849,urbana
+V0833,Calle 19 Sur con Carrera 39A,4.105771,-73.647487,urbana
+V0834,Calle 37B con Carrera 28,4.152323,-73.633601,urbana
+V0835,Calle 37B con Carrera 24,4.15211,-73.630015,urbana
+V0836,Avenida del Llano con Calle 37,4.150213,-73.628644,urbana
+V0837,Calle 3D con Carrera 28C,4.120368,-73.624882,urbana
+V0838,Calle 3 con Carrera 32B,4.118104,-73.629288,urbana
+V0839,Anillo Vial con Carrera 34,4.115515,-73.630429,urbana
+V0840,Calle 28 Sur con Carrera 37,4.099383,-73.646019,urbana
+V0841,Calle 24A Sur con Carrera 38A,4.101155,-73.648453,urbana
+V0842,Calle 25 Sur con Carrera 42,4.101817,-73.651178,urbana
+V0843,Calle 25 Sur con Carrera 45A,4.103363,-73.654416,urbana
+V0844,Loma Linda,4.109833,-73.661541,urbana
+V0845,Loma Linda,4.10952,-73.66373,urbana
+V0846,Teusaquillo,4.106967,-73.663209,urbana
+V0847,Loma Linda,4.107914,-73.659869,urbana
+V0848,Calle 23 Sur con Carrera 48,4.10628,-73.656238,urbana
+V0849,Calle 23 Sur con Carrera 48,4.106048,-73.656039,urbana
+V0850,Calle 19 Sur con Carrera 48,4.10913,-73.65456,urbana
+V0851,Santa Barbara,4.107398,-73.658392,urbana
+V0852,Loma Linda,4.107749,-73.661848,urbana
+V0853,Teusaquillo,4.107997,-73.663556,urbana
+V0854,Calle 37A con Carrera 25,4.15133,-73.631048,urbana
+V0855,Calle 34 con Carrera 26,4.148191,-73.632073,urbana
+V0856,Calle 29 con Carrera 27,4.145007,-73.63073,urbana
+V0857,Calle 26 con Carrera 25,4.143246,-73.628125,urbana
+V0858,Carrera 25 con Carrera 25A,4.141793,-73.627093,urbana
+V0859,Calle 24 con Carrera 22,4.140481,-73.624778,urbana
+V0860,Calle 25 con Carrera 20,4.141339,-73.62239,urbana
+V0861,Las Américas,4.124309,-73.653227,urbana
+V0862,Calle 10A Sur con Carrera 56,4.122901,-73.651472,urbana
+V0863,Calle 5 Sur con Carrera 53,4.122731,-73.64902,urbana
+V0864,Calle 30A con Carrera 23,4.147736,-73.628304,urbana
+V0865,Calle 48 con Carrera 52,4.159425,-73.655257,urbana
+V0866,Calle 48 con Carrera 54,4.159198,-73.65591,urbana
+V0867,Calle 9 con Carrera 18B,4.132266,-73.620351,urbana
+V0868,Calle 3 con Carrera 31B,4.1183,-73.628081,urbana
+V0869,Calle 11 Sur con Carrera 50,4.118944,-73.649936,urbana
+V0870,Calle 10B Sur con Calle 11 Sur,4.122079,-73.651549,urbana
+V0871,Calle 33B con Carrera 37,4.145148,-73.638016,urbana
+V0872,Calle 37A con Carrera 20C,4.150754,-73.622782,urbana
+V0873,Calle 40 con Carrera 20A,4.152886,-73.621258,urbana
+V0874,Calle 40 con Carrera 18,4.152076,-73.617647,urbana
+V0875,Calle 37A con Carrera 17B,4.149565,-73.617417,urbana
+V0876,Calle 39 con Carrera 15,4.150232,-73.614898,urbana
+V0877,Calle 39 con Carrera 12,4.149333,-73.611283,urbana
+V0878,Calle 25 Sur con Carrera 46,4.103604,-73.655313,urbana
+V0879,Calle 25 Sur con Carrera 42,4.101686,-73.651197,urbana
+V0880,Calle 24A Sur con Carrera 38,4.100827,-73.648141,urbana
+V0881,Calle 24 con Diagonal 23,4.140971,-73.630454,urbana
+V0882,Calle 23 con Carrera 25,4.13989,-73.627649,urbana
+V0883,Avenida 19 - Parque de la Memoria Histórica,4.13667,-73.621939,urbana
+V0884,Calle 12 con Carrera 18G,4.133441,-73.621535,urbana
+V0885,Calle 8A con Calle 8B,4.131926,-73.619244,urbana
